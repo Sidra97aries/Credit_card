@@ -5,7 +5,8 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score
 import streamlit as st
 
-credit_card_df= pd.read_csv("Credit_card/creditcard.csv")
+credit_card_df=  pd.read_csv('C:/Users/sidra/OneDrive/Desktop/PKC-2024/Credit_card_fruad_dectection/creditcard.csv')
+# credit_card_df= pd.read_csv("Credit_card/creditcard.csv")
 
 legit = credit_card_df[credit_card_df.Class==0]
 fraud = credit_card_df[credit_card_df.Class==1]
